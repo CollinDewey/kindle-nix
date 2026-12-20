@@ -12,7 +12,7 @@ fi
 # Since this is backed by FAT32, we're "stuck" with 4GB
 mkdir -p /mnt/base-us/system/nix
 fallocate -l 4095M /mnt/base-us/system/nix/nix.ext4
-mkfs.ext4 /mnt/base-us/system/nix/nix.ext4
+mkfs.ext4 -F /mnt/base-us/system/nix/nix.ext4
 
 # Create Nix store
 mntroot rw
